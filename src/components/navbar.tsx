@@ -12,13 +12,13 @@ export function Navbar() {
         <div className="flex items-center gap-2">
           <Link href="/" className="flex items-center gap-2 font-headline text-xl font-bold text-primary">
             <ShieldCheck className="h-8 w-8 text-accent" />
-            <span>Muneer الحكومية</span>
+            <span>Muneer للخدمات</span>
           </Link>
         </div>
 
         <nav className="hidden lg:flex items-center gap-6">
           <Link href="/" className="text-sm font-medium hover:text-accent transition-colors">الرئيسية</Link>
-          <Link href="#services" className="text-sm font-medium hover:text-accent transition-colors">الخدمات الإدارية</Link>
+          <Link href="#services" className="text-sm font-medium hover:text-accent transition-colors">الخدمات الإجرائية</Link>
           <Link href="#tools" className="text-sm font-medium hover:text-accent transition-colors">أدوات الدعم الذكية</Link>
           <Link href="#" className="text-sm font-medium hover:text-accent transition-colors text-green-600 font-bold">تواصل واتساب</Link>
         </nav>
@@ -43,7 +43,7 @@ export function Navbar() {
             <SheetContent side="right">
               <nav className="flex flex-col gap-4 mt-8">
                 <Link href="/" className="text-lg font-medium">الرئيسية</Link>
-                <Link href="#services" className="text-lg font-medium">الخدمات الإدارية</Link>
+                <Link href="#services" className="text-lg font-medium">الخدمات الإجرائية</Link>
                 <Link href="#tools" className="text-lg font-medium">أدوات الدعم الذكية</Link>
                 <Link href="/dashboard" className="text-lg font-medium">المعاملات الجارية</Link>
                 <Link href="#" className="text-lg font-medium text-green-600 flex items-center gap-2">

@@ -10,7 +10,6 @@ import { Label } from "@/components/ui/label"
 import { MessageSquare, FileSearch, UserPlus, Send, Loader2, CheckCircle2, AlertCircle } from "lucide-react"
 import { governmentalProcessFaq } from "@/ai/flows/governmental-process-faq-flow"
 import { documentComplianceReview } from "@/ai/flows/document-compliance-review-flow"
-import { intelligentFormCompletion } from "@/ai/flows/intelligent-form-completion-flow"
 
 export function AITools() {
   // FAQ State
@@ -65,19 +64,19 @@ export function AITools() {
     <section id="tools" className="py-20 bg-secondary/20">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 space-y-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-primary font-headline">أدواتنا الذكية</h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">نستخدم أحدث تقنيات الذكاء الصناعي لتسريع معاملاتك وضمان دقتها.</p>
+          <h2 className="text-3xl md:text-4xl font-bold text-primary font-headline">أدوات الدعم الذكية</h2>
+          <p className="text-muted-foreground max-w-2xl mx-auto">نستخدم تقنيات الذكاء الصناعي لتسريع معاملاتك الرسمية وضمان دقتها الإجرائية.</p>
         </div>
 
         <Tabs defaultValue="faq" className="max-w-4xl mx-auto">
           <TabsList className="grid w-full grid-cols-3 mb-8">
             <TabsTrigger value="faq" className="flex gap-2">
               <MessageSquare className="h-4 w-4" />
-              <span>استفسارات ذكية</span>
+              <span>استفسارات نظامية</span>
             </TabsTrigger>
             <TabsTrigger value="review" className="flex gap-2">
               <FileSearch className="h-4 w-4" />
-              <span>مراجعة الوثائق</span>
+              <span>مراجعة المستندات</span>
             </TabsTrigger>
             <TabsTrigger value="form" className="flex gap-2">
               <UserPlus className="h-4 w-4" />
@@ -88,8 +87,8 @@ export function AITools() {
           <TabsContent value="faq">
             <Card className="border-accent/20">
               <CardHeader>
-                <CardTitle>الاستفسارات الحكومية الذكية</CardTitle>
-                <CardDescription>اسأل أي سؤال حول الإجراءات واللوائح الرسمية في المملكة العربية السعودية.</CardDescription>
+                <CardTitle>الاستفسارات الإجرائية الذكية</CardTitle>
+                <CardDescription>اسأل أي سؤال حول الإجراءات واللوائح الرسمية المعمول بها.</CardDescription>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="flex gap-2">
@@ -115,8 +114,8 @@ export function AITools() {
           <TabsContent value="review">
             <Card className="border-accent/20">
               <CardHeader>
-                <CardTitle>مراجعة الوثائق الآلية</CardTitle>
-                <CardDescription>تحليل الوثائق الحكومية للتأكد من اكتمالها وتوافقها مع المعايير قبل التقديم.</CardDescription>
+                <CardTitle>مراجعة الوثائق الرسمية</CardTitle>
+                <CardDescription>تحليل الوثائق للتأكد من اكتمالها وتوافقها مع المعايير الإجرائية قبل التقديم.</CardDescription>
               </CardHeader>
               <CardContent className="space-y-6">
                 <div className="space-y-2">
@@ -135,12 +134,12 @@ export function AITools() {
                   <div className="space-y-4 border-t pt-4">
                     <div className="flex items-center gap-2 font-bold text-lg">
                       {docReview.isCompliant ? <CheckCircle2 className="text-green-600" /> : <AlertCircle className="text-amber-600" />}
-                      <span>{docReview.isCompliant ? "الوثيقة متوافقة" : "توجد ملاحظات على الوثيقة"}</span>
+                      <span>{docReview.isCompliant ? "الوثيقة متوافقة" : "توجد ملاحظات إجرائية"}</span>
                     </div>
                     <p className="text-sm text-muted-foreground">{docReview.summary}</p>
                     {docReview.issues?.length > 0 && (
                       <div className="space-y-2">
-                        <Label className="text-red-600">المشاكل المكتشفة:</Label>
+                        <Label className="text-red-600">الملاحظات المكتشفة:</Label>
                         <ul className="list-disc pr-5 space-y-1">
                           {docReview.issues.map((issue: any, i: number) => (
                             <li key={i} className="text-sm">
@@ -161,13 +160,13 @@ export function AITools() {
              <Card className="border-accent/20">
               <CardHeader>
                 <CardTitle>التعبئة الذكية للنماذج</CardTitle>
-                <CardDescription>استخدم بياناتك المسجلة مسبقاً لتعبئة النماذج الحكومية المعقدة في ثوانٍ.</CardDescription>
+                <CardDescription>استخدم بياناتك المسجلة مسبقاً لتعبئة النماذج الإجرائية المعقدة في ثوانٍ.</CardDescription>
               </CardHeader>
               <CardContent className="space-y-6">
                 <div className="p-8 text-center border-2 border-dashed rounded-xl border-accent/20 bg-accent/5">
                   <UserPlus className="h-12 w-12 mx-auto text-accent mb-4" />
-                  <p className="font-medium">قم بربط حسابك الحكومي أو ارفع ملفك الشخصي</p>
-                  <p className="text-sm text-muted-foreground mt-2">سيقوم النظام بتحليل بياناتك وتعبئة النماذج المطلوبة تلقائياً.</p>
+                  <p className="font-medium">قم بربط ملفك التعريفي أو ارفع مستنداتك</p>
+                  <p className="text-sm text-muted-foreground mt-2">سيقوم النظام بتحليل بياناتك وتعبئة النماذج المطلوبة تلقائياً وفق الأنظمة المعمول بها.</p>
                   <Button className="mt-6 bg-primary text-white">بدء الربط الذكي</Button>
                 </div>
               </CardContent>

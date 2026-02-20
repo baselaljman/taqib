@@ -33,7 +33,7 @@ export default function Home() {
           <div className="container mx-auto px-4 relative">
             <div className="text-center mb-16 space-y-4">
               <h2 className="text-3xl md:text-4xl font-bold font-headline">لماذا تختار Muneer؟</h2>
-              <p className="text-primary-foreground/70 max-w-2xl mx-auto">نلتزم بدعم متطلبات السلامة والأمن وتوثيق المستندات بأعلى المعايير.</p>
+              <p className="text-primary-foreground/70 max-w-2xl mx-auto">نلتزم بدعم متطلبات السلامة والأمن وتوثيق المستندات بأعلى المعايير النظامية.</p>
             </div>
 
             <div className="grid md:grid-cols-4 gap-8">
@@ -73,7 +73,7 @@ export default function Home() {
           <div className="bg-secondary rounded-3xl p-8 md:p-16 flex flex-col md:flex-row items-center gap-12">
             <div className="flex-1 space-y-6">
               <h2 className="text-3xl font-bold text-primary font-headline">جاهزون لإنجاز معاملاتك؟</h2>
-              <p className="text-muted-foreground text-lg">انضم إلى آلاف المستفيدين من خدمات تيسير الإجراءات الحكومية.</p>
+              <p className="text-muted-foreground text-lg">انضم إلى آلاف المستفيدين من خدمات تيسير الإجراءات الرسمية.</p>
               <ul className="space-y-3">
                 <li className="flex items-center gap-3">
                   <div className="h-6 w-6 rounded-full bg-accent flex items-center justify-center text-white text-xs font-bold">1</div>
@@ -118,7 +118,7 @@ export default function Home() {
       <footer className="bg-white border-t py-12">
         <div className="container mx-auto px-4 grid md:grid-cols-4 gap-8">
           <div className="space-y-4">
-            <h3 className="font-bold text-xl text-primary font-headline">Muneer الحكومية</h3>
+            <h3 className="font-bold text-xl text-primary font-headline">Muneer للخدمات</h3>
             <p className="text-sm text-muted-foreground">منصتكم الموثوقة لتيسير الإجراءات الرسمية والإدارية في المملكة.</p>
           </div>
           <div>
@@ -138,7 +138,7 @@ export default function Home() {
           </div>
           <div>
             <h4 className="font-bold mb-4">تواصل معنا</h4>
-            <p className="text-sm text-muted-foreground">info@muneer.gov.sa</p>
+            <p className="text-sm text-muted-foreground">info@muneer.io</p>
             <p className="text-sm text-muted-foreground flex items-center gap-2">
               <MessageCircle className="h-4 w-4 text-green-600" />
               تواصل عبر واتساب
@@ -146,7 +146,7 @@ export default function Home() {
           </div>
         </div>
         <div className="container mx-auto px-4 mt-12 pt-8 border-t text-center text-sm text-muted-foreground">
-          &copy; {new Date().getFullYear()} Muneer الحكومية. جميع الحقوق محفوظة.
+          &copy; {new Date().getFullYear()} Muneer. جميع الحقوق محفوظة.
         </div>
       </footer>
     </div>

@@ -12,13 +12,13 @@ export function Hero() {
         <div className="space-y-6">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/10 text-accent text-sm font-medium">
             <Sparkles className="h-4 w-4" />
-            <span>حلول إدارية متكاملة</span>
+            <span>حلول إدارية ونظامية متكاملة</span>
           </div>
           <h1 className="text-4xl md:text-6xl font-bold leading-tight text-primary font-headline">
-            تيسير الإجراءات والخدمات الحكومية العامة
+            تيسير الإجراءات والخدمات العامة الرسمية
           </h1>
           <p className="text-lg text-muted-foreground max-w-lg">
-            نقدم الدعم الإداري في المعاملات الرسمية لضمان تيسير الإقامة والتنقل، وتسهيل استخراج الوثائق، ومساندة المؤسسات والأفراد في كافة الإجراءات الحكومية.
+            نقدم الدعم الإداري في المعاملات الرسمية لضمان تيسير الإقامة والتنقل، وتسهيل استخراج الوثائق، ومساندة المؤسسات والأفراد في كافة الإجراءات النظامية.
           </p>
           <div className="flex flex-wrap gap-4">
             <Button size="lg" className="bg-primary text-white px-8">استكشف الخدمات</Button>

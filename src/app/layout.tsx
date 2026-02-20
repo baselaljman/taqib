@@ -2,8 +2,8 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Muneer الحكومية | منير للخدمات الحكومية الإلكترونية',
-  description: 'منصة منير لتقديم الخدمات العامة الإلكترونية، تعقيب المعاملات، ومراجعة الدوائر الحكومية باستخدام الذكاء الصناعي.',
+  title: 'Muneer | منير للخدمات الإجرائية والمعاملات الرسمية',
+  description: 'منصة منير لتقديم الخدمات العامة الإلكترونية، تعقيب المعاملات، ومراجعة الجهات الرسمية باستخدام الذكاء الصناعي.',
 };
 
 export default function RootLayout({
