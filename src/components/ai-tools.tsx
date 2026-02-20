@@ -5,7 +5,6 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
-import { Textarea } from "@/components/ui/textarea"
 import { Label } from "@/components/ui/label"
 import { MessageSquare, FileSearch, UserPlus, Send, Loader2, CheckCircle2, AlertCircle } from "lucide-react"
 import { governmentalProcessFaq } from "@/ai/flows/governmental-process-faq-flow"
@@ -65,7 +64,7 @@ export function AITools() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 space-y-4">
           <h2 className="text-3xl md:text-4xl font-bold text-primary font-headline">أدوات الدعم الذكية</h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">نستخدم تقنيات الذكاء الصناعي لتسريع معاملاتك الرسمية وضمان دقتها الإجرائية.</p>
+          <p className="text-muted-foreground max-w-2xl mx-auto">نستخدم تقنيات الذكاء الصناعي لتسريع معاملاتك الرسمية وضمان دقتها الإجرائية والنظامية.</p>
         </div>
 
         <Tabs defaultValue="faq" className="max-w-4xl mx-auto">
@@ -160,13 +159,13 @@ export function AITools() {
              <Card className="border-accent/20">
               <CardHeader>
                 <CardTitle>التعبئة الذكية للنماذج</CardTitle>
-                <CardDescription>استخدم بياناتك المسجلة مسبقاً لتعبئة النماذج الإجرائية المعقدة في ثوانٍ.</CardDescription>
+                <CardDescription>استخدم بياناتك المسجلة مسبقاً لتعبئة النماذج الإجرائية في ثوانٍ.</CardDescription>
               </CardHeader>
               <CardContent className="space-y-6">
                 <div className="p-8 text-center border-2 border-dashed rounded-xl border-accent/20 bg-accent/5">
                   <UserPlus className="h-12 w-12 mx-auto text-accent mb-4" />
                   <p className="font-medium">قم بربط ملفك التعريفي أو ارفع مستنداتك</p>
-                  <p className="text-sm text-muted-foreground mt-2">سيقوم النظام بتحليل بياناتك وتعبئة النماذج المطلوبة تلقائياً وفق الأنظمة المعمول بها.</p>
+                  <p className="text-sm text-muted-foreground mt-2">سيقوم النظام بتحليل بياناتك وتعبئة النماذج المطلوبة تلقائياً وفق الأنظمة الرسمية المعمول بها.</p>
                   <Button className="mt-6 bg-primary text-white">بدء الربط الذكي</Button>
                 </div>
               </CardContent>

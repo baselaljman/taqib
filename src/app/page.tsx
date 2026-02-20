@@ -18,7 +18,7 @@ export default function Home() {
         <section className="py-12 bg-white border-y">
           <div className="container mx-auto px-4 text-center space-y-6">
             <h2 className="text-2xl md:text-3xl font-bold text-primary">نستقبل جميع الاستفسارات من الأفراد والمؤسسات</h2>
-            <p className="text-muted-foreground">فريقنا جاهز للرد على تساؤلاتكم حول كافة الإجراءات الرسمية.</p>
+            <p className="text-muted-foreground">فريقنا جاهز للرد على تساؤلاتكم حول كافة الإجراءات والنظم الرسمية.</p>
             <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white gap-3 px-12 py-6 text-xl rounded-2xl shadow-lg">
               <MessageCircle className="h-6 w-6" />
               أرسل لنا الآن واتساب
@@ -33,7 +33,7 @@ export default function Home() {
           <div className="container mx-auto px-4 relative">
             <div className="text-center mb-16 space-y-4">
               <h2 className="text-3xl md:text-4xl font-bold font-headline">لماذا تختار Muneer؟</h2>
-              <p className="text-primary-foreground/70 max-w-2xl mx-auto">نلتزم بدعم متطلبات السلامة والأمن وتوثيق المستندات بأعلى المعايير النظامية.</p>
+              <p className="text-primary-foreground/70 max-w-2xl mx-auto">نلتزم بدعم متطلبات السلامة والأمن وتوثيق المستندات بأعلى المعايير النظامية والإدارية.</p>
             </div>
 
             <div className="grid md:grid-cols-4 gap-8">
@@ -49,7 +49,7 @@ export default function Home() {
                   <CheckCircle className="h-8 w-8 text-accent" />
                 </div>
                 <h3 className="text-xl font-bold">المصادقة والتوثيق</h3>
-                <p className="text-primary-foreground/60 text-sm">اعتماد المستندات وضمان صحتها لدى الجهات الرسمية.</p>
+                <p className="text-primary-foreground/60 text-sm">اعتماد المستندات وضمان صحتها لدى الجهات المختصة.</p>
               </div>
               <div className="text-center space-y-4">
                 <div className="mx-auto w-16 h-16 flex items-center justify-center rounded-2xl bg-white/10 backdrop-blur-md">
@@ -85,7 +85,7 @@ export default function Home() {
                 </li>
                 <li className="flex items-center gap-3">
                   <div className="h-6 w-6 rounded-full bg-accent flex items-center justify-center text-white text-xs font-bold">3</div>
-                  <span>متابعة إنجاز المعاملة رسمياً</span>
+                  <span>متابعة إنجاز المعاملة نظامياً</span>
                 </li>
               </ul>
               <div className="flex gap-4 mt-6">
@@ -100,7 +100,7 @@ export default function Home() {
                </div>
                <div className="bg-white p-6 rounded-2xl shadow-sm space-y-2 translate-y-8">
                  <h4 className="font-bold text-primary">دعم التراخيص</h4>
-                 <p className="text-sm text-muted-foreground">للأنشطة التجارية</p>
+                 <p className="text-sm text-muted-foreground">للأنشطة المهنية</p>
                </div>
                <div className="bg-white p-6 rounded-2xl shadow-sm space-y-2">
                  <h4 className="font-bold text-primary">إدارة الوثائق</h4>
@@ -108,7 +108,7 @@ export default function Home() {
                </div>
                <div className="bg-white p-6 rounded-2xl shadow-sm space-y-2 translate-y-8">
                  <h4 className="font-bold text-primary">إنجاز دقيق</h4>
-                 <p className="text-sm text-muted-foreground">للمعاملات الرسمية</p>
+                 <p className="text-sm text-muted-foreground">للمعاملات النظامية</p>
                </div>
             </div>
           </div>
@@ -125,7 +125,7 @@ export default function Home() {
             <h4 className="font-bold mb-4">روابط الوصول</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li><a href="#" className="hover:text-primary">عن المنصة</a></li>
-              <li><a href="#services" className="hover:text-primary">الخدمات الإدارية</a></li>
+              <li><a href="#services" className="hover:text-primary">الخدمات الإجرائية</a></li>
               <li><a href="#" className="hover:text-primary">الاستفسارات العامة</a></li>
             </ul>
           </div>
