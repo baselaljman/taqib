@@ -16,7 +16,7 @@ export default function Home() {
         <div className="bg-amber-50 border-b border-amber-200 py-3">
           <div className="container mx-auto px-4 flex items-center justify-center gap-2 text-xs md:text-sm text-amber-900 font-medium text-center">
             <AlertCircle className="h-4 w-4 shrink-0" />
-            <span>تنبيه هام: مكتب الشمري هو منصة استشارية إدارية خاصة ومستقلة تماماً، لا ندعي تمثيل أي قطاع رسمي ولسنا جهة تابعة لأي مرفق إداري عام.</span>
+            <span>تنبيه هام: مكتب الشمري هو مكتب استشارات إدارية خاصة ومستقلة تماماً، لا ندعي تمثيل أي قطاع رسمي ولسنا جهة تابعة لأي مرفق إداري عام.</span>
           </div>
         </div>
 
@@ -129,9 +129,9 @@ export default function Home() {
         <div className="container mx-auto px-4 grid md:grid-cols-4 gap-8">
           <div className="space-y-4">
             <h3 className="font-bold text-xl text-primary font-headline">الشمري للاستشارات الإدارية</h3>
-            <p className="text-sm text-muted-foreground">منصتكم المستقلة لتيسير الإجراءات الرسمية والمهنية والإدارية من خلال دعم استشاري متخصص.</p>
+            <p className="text-sm text-muted-foreground">مكتب استشارات إدارية خاص ومستقل لتيسير الإجراءات الرسمية والمهنية من خلال دعم فني متخصص.</p>
             <div className="p-3 bg-secondary/50 rounded-lg text-[10px] leading-relaxed text-muted-foreground border border-muted">
-              تنبيه قانوني: مكتب الشمري هو علامة تجارية مملوكة لمؤسسة خاصة تقدم خدمات استشارية مهنية. نحن لا ندعي تمثيل أي جهة رسمية ولسنا منصة تابعة لأي قطاع إداري عام. خدماتنا تقتصر على الدعم الفني والإداري الاستشاري وتيسير المسارات النظامية.
+              تنبيه قانوني هام: مكتب الشمري هو مكتب استشارات إدارية خاص ومستقل تماماً. نحن لا ندعي تمثيل أي جهة رسمية ولسنا منصة تابعة لأي قطاع إداري عام. خدماتنا تقتصر على الدعم الفني والإداري الاستشاري وتيسير المسارات النظامية العامة.
             </div>
           </div>
           <div>
@@ -151,7 +151,7 @@ export default function Home() {
           </div>
           <div>
             <h4 className="font-bold mb-4">تواصل معنا</h4>
-            <p className="text-sm text-muted-foreground">info@alshammari.io</p>
+            <p className="text-sm text-muted-foreground">info@taqiboffice.com</p>
             <p className="text-sm text-muted-foreground flex items-center gap-2">
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-green-600 transition-colors">
                 <MessageCircle className="h-4 w-4 text-green-600" />
@@ -161,7 +161,7 @@ export default function Home() {
           </div>
         </div>
         <div className="container mx-auto px-4 mt-12 pt-8 border-t text-center text-sm text-muted-foreground pb-20 md:pb-8">
-          &copy; {new Date().getFullYear()} الشمري. جميع الحقوق محفوظة كعلامة تجارية استشارية مستقلة.
+          &copy; {new Date().getFullYear()} الشمري للاستشارات الإدارية. جميع الحقوق محفوظة كمكتب استشاري مستقل.
         </div>
       </footer>
     </div>
