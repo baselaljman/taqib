@@ -4,8 +4,8 @@ import { WhatsappStickyBar } from '@/components/whatsapp-sticky-bar';
 import Script from 'next/script';
 
 export const metadata: Metadata = {
-  title: 'الشمري | خدمات إدارية واستشارية مستقلة لتيسير المسارات النظامية',
-  description: 'مكتب الشمري لتقديم الخدمات الاستشارية الإدارية، دعم المعاملات، وتنسيق المسارات النظامية باستخدام حلول مهنية ومستقلة تماماً.',
+  title: 'الشمري للخدمات الإدارية | مكتب استشارات مستقل لتيسير المسارات النظامية',
+  description: 'مكتب الشمري لتقديم الخدمات الاستشارية الإدارية، دعم تنظيم الوثائق، وتنسيق المسارات الإجرائية من خلال حلول مهنية ومستقلة تماماً.',
 };
 
 export default function RootLayout({
@@ -19,6 +19,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+        
         {/* Google tag (gtag.js) */}
         <Script
           async
