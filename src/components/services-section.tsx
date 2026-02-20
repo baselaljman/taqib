@@ -1,5 +1,5 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { Globe, FileText, Briefcase, Landmark } from "lucide-react"
+import { Globe, FileText, Briefcase, Landmark, ShieldCheck } from "lucide-react"
 
 const categories = [
   {
@@ -8,11 +8,11 @@ const categories = [
     icon: Landmark,
     services: [
       { name: "تسهيل الإجراءات الرسمية والإدارية", description: "دعم إشرافي وتنظيمي لضمان سلاسة المسار الإداري." },
-      { name: "دعم إداري في الإجراءات الرسمية", description: "مساندة في التحضير والاستيفاء الكامل للمتطلبات." },
+      { name: "دعم إداري في الإجراءات النظامية", description: "مساندة في التحضير والاستيفاء الكامل للمتطلبات." },
       { name: "تسهيل استخراج الوثائق الرسمية", description: "متابعة مهنية وتنسيقية لضمان إصدار المستندات." },
-      { name: "مساندة في إنجاز الإجراءات النظامية", description: "حلول استشارية لتنظيم الملفات الإدارية المعقدة." },
-      { name: "المساعدة في تسوية المخالفات", description: "استشارات إدارية لتسوية الملفات العالقة والمتعثرة." },
-      { name: "إنهاء القضايا العالقة", description: "دعم إداري مهني لرفع القيود وتسوية الوضع النظامي." },
+      { name: "مساندة في إنجاز المسارات النظامية", description: "حلول استشارية لتنظيم الملفات الإدارية المعقدة." },
+      { name: "المساعدة في تسوية المخالفات الإدارية", description: "استشارات مهنية لتسوية الملفات العالقة والمتعثرة." },
+      { name: "دعم إنهاء الملفات العالقة", description: "دعم إداري مهني لرفع القيود وتسوية الوضع الإجرائي." },
     ]
   },
   {
@@ -20,10 +20,10 @@ const categories = [
     description: "تنسيق وتيسير مسارات التنقل",
     icon: Globe,
     services: [
-      { name: "تيسير الإقامة والتنقل", description: "إدارة استشارية وتيسير لوثائق الإقامة والتنقل الشخصي." },
+      { name: "تيسير وثائق الإقامة والتنقل", description: "إدارة استشارية وتيسير لوثائق الإقامة والتنقل الشخصي." },
       { name: "تسهيل إصدار وثائق السفر", description: "دعم في تحضير وتجهيز متطلبات وثائق السفر." },
-      { name: "تسهيل رفع قيود السفر", description: "استشارات مهنية لمعالجة طلبات رفع القيود الإجرائية." },
-      { name: "إدارة وتجديد وثائق الإقامة", description: "تنظيم إداري لمواعيد وتجديد هويات المقيمين." },
+      { name: "تسهيل رفع قيود السفر الإجرائية", description: "استشارات مهنية لمعالجة طلبات رفع القيود الإدارية." },
+      { name: "إدارة وتنظيم وثائق الإقامة", description: "تنظيم إداري لمواعيد وتجديد هويات المقيمين." },
     ]
   },
   {
@@ -43,7 +43,7 @@ const categories = [
     description: "تنظيم مسارات الأعمال والأنشطة",
     icon: Briefcase,
     services: [
-      { name: "دعم تراخيص الأعمال", description: "تسهيل متطلبات الحصول على التصاريح المهنية." },
+      { name: "دعم تراخيص الأعمال والأنشطة", description: "تسهيل متطلبات الحصول على التصاريح المهنية." },
       { name: "إدارة وتنظيم شؤون العمل", description: "تنسيق إداري لشؤون الكوادر والموارد البشرية." },
       { name: "دعم تسجيل الأنشطة التجارية", description: "مساندة في إجراءات تأسيس وتسجيل الكيانات المهنية." },
       { name: "تنسيق العلاقات العمالية", description: "تنظيم استشاري لشؤون العمل والعلاقات المهنية." },
@@ -56,8 +56,11 @@ export function ServicesSection() {
   return (
     <section id="services" className="py-20 bg-background">
       <div className="container mx-auto px-4 text-center mb-12">
-        <h2 className="text-3xl font-bold text-primary mb-4">نقدم الخدمات الاستشارية التالية</h2>
-        <p className="text-muted-foreground">نعمل على تنظيم ودعم مساراتك الإدارية بكفاءة استشارية عالية.</p>
+        <h2 className="text-3xl font-bold text-primary mb-4 flex items-center justify-center gap-3">
+          <ShieldCheck className="h-8 w-8 text-accent" />
+          الخدمات الاستشارية المتاحة
+        </h2>
+        <p className="text-muted-foreground">نعمل على تنظيم ودعم مساراتك الإدارية بكفاءة استشارية من خلال مكتبنا المستقل.</p>
       </div>
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -73,7 +76,7 @@ export function ServicesSection() {
                 {cat.services.map((svc, sidx) => (
                   <Card key={sidx} className="hover:shadow-md transition-shadow border-none bg-secondary/30">
                     <CardHeader className="p-4">
-                      <CardTitle className="text-sm">{svc.name}</CardTitle>
+                      <CardTitle className="text-sm font-bold">{svc.name}</CardTitle>
                       <CardDescription className="text-xs">{svc.description}</CardDescription>
                     </CardHeader>
                   </Card>
