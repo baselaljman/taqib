@@ -1,44 +1,45 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { FileText, Globe, UserCheck, SearchCode, Building2, Gavel, FileCheck, RefreshCw } from "lucide-react"
+import { Building2, Globe, UserCheck, SearchCode, ShieldCheck, FileText, Briefcase, Landmark } from "lucide-react"
 
 const categories = [
   {
-    title: "الخدمات العامة",
-    description: "استشارات وحلول متكاملة",
-    icon: Building2,
+    title: "الإجراءات الرسمية والإدارية",
+    description: "تسهيل ومساندة في المعاملات الحكومية",
+    icon: Landmark,
     services: [
-      { name: "الاستشارات القانونية", description: "استشارات متخصصة في القضايا الحكومية مثل الضرائب والتراخيص." },
-      { name: "خدمات التسجيل الإلكتروني", description: "تسجيل الشركات والأفراد وطلبات التراخيص عبر الإنترنت." },
-      { name: "خدمات الحصول على التصاريح", description: "توفير وسيلة إلكترونية للحصول على التصاريح الحكومية." },
+      { name: "تسهيل الإجراءات الرسمية والإدارية", description: "دعم إداري شامل لضمان سرعة الإنجاز." },
+      { name: "مساندة في إنجاز الإجراءات الحكومية", description: "متابعة دقيقة لكافة الخطوات المطلوبة." },
+      { name: "المساعدة في تسوية المخالفات", description: "إدارة وإنهاء القضايا العالقة والمتعثرة." },
     ]
   },
   {
-    title: "خدمات إلكترونية",
-    description: "منصة واحدة لجميع احتياجاتك",
+    title: "وثائق الإقامة والسفر",
+    description: "إدارة وتيسير التنقل والإقامة",
     icon: Globe,
     services: [
-      { name: "إصدار الشهادات والتراخيص", description: "استخراج شهادات الميلاد، الجنسية، والتراخيص التجارية." },
-      { name: "التقارير الحكومية", description: "رفع التقارير المتعلقة بالمعاملات بشكل آمن." },
-      { name: "إدارة الحسابات الحكومية", description: "متابعة وإدارة حساباتك على الأنظمة الحكومية المختلفة." },
+      { name: "إدارة وثائق الإقامة والسفر", description: "تيسير الإقامة والتنقل وإصدار الوثائق." },
+      { name: "تسهيل إصدار وثائق السفر", description: "دعم إجراءات الجوازات والتأشيرات." },
+      { name: "تسهيل رفع قيود السفر", description: "معالجة الطلبات الرسمية لرفع القيود." },
     ]
   },
   {
-    title: "خدمات التعقيب",
-    description: "متابعة دقيقة لمعاملاتك",
-    icon: UserCheck,
+    title: "التوثيق والمصادقة",
+    description: "اعتماد وتوثيق المستندات الرسمية",
+    icon: FileText,
     services: [
-      { name: "متابعة المعاملات الحكومية", description: "متابعة التأشيرات، الإقامات، والتراخيص في الدوائر الرسمية." },
-      { name: "تقديم الاستفسارات الحكومية", description: "التفاعل المباشر مع الدوائر الحكومية وتقديم الاستفسارات." },
+      { name: "دعم متطلبات التوثيق والمصادقة", description: "اعتماد وتوثيق المستندات لدى الجهات المختصة." },
+      { name: "إدارة الوثائق الرسمية", description: "تسهيل استخراج وتجديد الهوية والوثائق الأسرية." },
+      { name: "دعم إجراءات الهوية الشخصية", description: "تنظيم وتنسيق متطلبات الهوية الوطنية." },
     ]
   },
   {
-    title: "مراجعة الدوائر الحكومية",
-    description: "تحليل وضمان نجاح المعاملات",
-    icon: SearchCode,
+    title: "شؤون العمل والتراخيص",
+    description: "تنظيم الأعمال والعلاقات العمالية",
+    icon: Briefcase,
     services: [
-      { name: "مراجعة الوثائق الحكومية", description: "التأكد من صحة الوثائق وتوافقها مع القوانين المحلية." },
-      { name: "تحليل المعاملات الحكومية", description: "تحليل شامل لحالة معاملتك مع حلول ذكية للنجاح." },
-      { name: "خدمة تحويل المعاملات", description: "تسهيل تحويل المعاملات بين الدوائر المختلفة بكفاءة." },
+      { name: "تنظيم شؤون العمل والتراخيص", description: "دعم تراخيص الأعمال وإجراءات الأنشطة التجارية." },
+      { name: "تنسيق العلاقات العمالية", description: "إدارة وتنسيق شؤون الموارد البشرية." },
+      { name: "تصاريح المشاريع والأنشطة", description: "تسهيل الحصول على التصاريح المهنية والتجارية." },
     ]
   }
 ]
@@ -48,8 +49,8 @@ export function ServicesSection() {
     <section id="services" className="py-20 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 space-y-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-primary font-headline">خدماتنا الشاملة</h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">نقدم مجموعة واسعة من الحلول لمساعدتك في إنجاز معاملاتك الحكومية بكل يسر وسهولة.</p>
+          <h2 className="text-3xl md:text-4xl font-bold text-primary font-headline">إنجاز الخدمات الحكومية</h2>
+          <p className="text-muted-foreground max-w-2xl mx-auto">نعمل على تيسير كافة الإجراءات الإدارية والرسمية بكفاءة عالية ومهنية متخصصة.</p>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">

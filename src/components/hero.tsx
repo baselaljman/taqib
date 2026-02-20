@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button"
-import { ArrowLeft, Sparkles } from "lucide-react"
+import { ArrowLeft, Sparkles, MessageCircle } from "lucide-react"
 import Image from "next/image"
 import { PlaceHolderImages } from "@/lib/placeholder-images"
 
@@ -12,17 +12,20 @@ export function Hero() {
         <div className="space-y-6">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/10 text-accent text-sm font-medium">
             <Sparkles className="h-4 w-4" />
-            <span>مدعوم بالذكاء الصناعي</span>
+            <span>حلول إدارية متكاملة</span>
           </div>
           <h1 className="text-4xl md:text-6xl font-bold leading-tight text-primary font-headline">
-            مرحباً بك في الموقع الرسمي لخدماتنا الحكومية الإلكترونية
+            تيسير الإجراءات والخدمات الحكومية العامة
           </h1>
           <p className="text-lg text-muted-foreground max-w-lg">
-            نحن هنا لخدمتك! نقدم مجموعة من الخدمات العامة الإلكترونية التي تسهل عليك إنجاز المعاملات الحكومية بكل سلاسة وشفافية، مع ضمان الدقة والسرعة.
+            نقدم الدعم الإداري في المعاملات الرسمية لضمان تيسير الإقامة والتنقل، وتسهيل استخراج الوثائق، ومساندة المؤسسات والأفراد في كافة الإجراءات الحكومية.
           </p>
           <div className="flex flex-wrap gap-4">
-            <Button size="lg" className="bg-primary text-white px-8">ابدأ الآن</Button>
-            <Button size="lg" variant="outline" className="border-accent text-accent">استكشف الخدمات</Button>
+            <Button size="lg" className="bg-primary text-white px-8">استكشف الخدمات</Button>
+            <Button size="lg" variant="outline" className="border-green-600 text-green-600 hover:bg-green-50 flex gap-2">
+              <MessageCircle className="h-5 w-5" />
+              تواصل معنا واتساب
+            </Button>
           </div>
         </div>
         <div className="relative aspect-video md:aspect-square rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
