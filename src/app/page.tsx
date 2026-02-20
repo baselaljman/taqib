@@ -11,11 +11,11 @@ export default function Home() {
       <Navbar />
       
       <main className="flex-1">
-        {/* إخلاء مسؤولية علوي بارز لضمان شفافية جوجل */}
+        {/* إخلاء مسؤولية علوي بارز لضمان الشفافية والامتثال لسياسات الإعلانات */}
         <div className="bg-amber-50 border-b border-amber-200 py-3">
           <div className="container mx-auto px-4 flex items-center justify-center gap-2 text-xs md:text-sm text-amber-900 font-medium">
             <AlertCircle className="h-4 w-4 shrink-0" />
-            <span>تنبيه هام: Muneer هي منصة استشارية إدارية خاصة ومستقلة تماماً، لا ندعي تمثيل أي قطاع رسمي ولسنا جهة تابعة لأي مرفق إداري عام.</span>
+            <span>تنبيه هام: مكتب الشمري هو منصة استشارية إدارية خاصة ومستقلة تماماً، لا ندعي تمثيل أي قطاع رسمي ولسنا جهة تابعة لأي مرفق إداري عام.</span>
           </div>
         </div>
 
@@ -25,11 +25,11 @@ export default function Home() {
         
         <section className="py-12 bg-white border-y">
           <div className="container mx-auto px-4 text-center space-y-6">
-            <h2 className="text-2xl md:text-3xl font-bold text-primary">استشارات مهنية متخصصة للأفراد والمؤسسات</h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto">فريقنا الاستشاري جاهز لتقديم الدعم الفني والإداري حول كافة الإجراءات والنظم المعمول بها لضمان جودة معاملاتك.</p>
+            <h2 className="text-2xl md:text-3xl font-bold text-primary font-headline">نستقبل جميع الاستفسارات من الأفراد والمؤسسات</h2>
+            <p className="text-muted-foreground max-w-2xl mx-auto">فريقنا الاستشاري جاهز لتقديم الدعم الفني والإداري حول كافة الإجراءات والنظم المعمول بها لضمان جودة معاملاتكم الإدارية.</p>
             <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white gap-3 px-12 py-6 text-xl rounded-2xl shadow-lg">
               <MessageCircle className="h-6 w-6" />
-              تواصل للاستفسارات المهنية عبر واتساب
+              ارسل لنا الآن واتساب للاستفسارات المهنية
             </Button>
           </div>
         </section>
@@ -40,7 +40,7 @@ export default function Home() {
           <div className="absolute top-0 right-0 w-64 h-64 bg-accent/20 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl" />
           <div className="container mx-auto px-4 relative">
             <div className="text-center mb-16 space-y-4">
-              <h2 className="text-3xl md:text-4xl font-bold font-headline">لماذا تختار Muneer للدعم الاستشاري؟</h2>
+              <h2 className="text-3xl md:text-4xl font-bold font-headline">لماذا تختار الشمري للدعم الاستشاري؟</h2>
               <p className="text-primary-foreground/70 max-w-2xl mx-auto">نلتزم بتقديم مساندة إدارية شاملة تضمن استيفاء كافة المتطلبات النظامية بأعلى المعايير المهنية.</p>
             </div>
 
@@ -81,7 +81,7 @@ export default function Home() {
           <div className="bg-secondary rounded-3xl p-8 md:p-16 flex flex-col md:flex-row items-center gap-12">
             <div className="flex-1 space-y-6">
               <h2 className="text-3xl font-bold text-primary font-headline">جاهزون لتنظيم مساراتكم الإدارية؟</h2>
-              <p className="text-muted-foreground text-lg">انضم إلى آلاف المستفيدين من خدمات تيسير الإجراءات الرسمية والمهنية عبر مكتبنا الاستشاري.</p>
+              <p className="text-muted-foreground text-lg">انضم إلى آلاف المستفيدين من خدمات تيسير الإجراءات الرسمية والمهنية عبر مكتبنا الاستشاري المستقل.</p>
               <ul className="space-y-3">
                 <li className="flex items-center gap-3">
                   <div className="h-6 w-6 rounded-full bg-accent flex items-center justify-center text-white text-xs font-bold">1</div>
@@ -98,7 +98,7 @@ export default function Home() {
               </ul>
               <div className="flex gap-4 mt-6">
                 <Button size="lg" className="bg-primary hover:bg-primary/90">سجل حسابك</Button>
-                <Button size="lg" variant="outline" className="border-green-600 text-green-600">تواصل واتساب</Button>
+                <Button size="lg" variant="outline" className="border-green-600 text-green-600">تواصل واتساب الآن</Button>
               </div>
             </div>
             <div className="flex-1 grid grid-cols-2 gap-4">
@@ -126,10 +126,10 @@ export default function Home() {
       <footer className="bg-white border-t py-12">
         <div className="container mx-auto px-4 grid md:grid-cols-4 gap-8">
           <div className="space-y-4">
-            <h3 className="font-bold text-xl text-primary font-headline">Muneer للاستشارات</h3>
+            <h3 className="font-bold text-xl text-primary font-headline">الشمري للاستشارات الإدارية</h3>
             <p className="text-sm text-muted-foreground">منصتكم المستقلة لتيسير الإجراءات الرسمية والمهنية والإدارية من خلال دعم استشاري متخصص.</p>
             <div className="p-3 bg-secondary/50 rounded-lg text-[10px] leading-relaxed text-muted-foreground border border-muted">
-              تنبيه قانوني: Muneer هي علامة تجارية مملوكة لمؤسسة خاصة تقدم خدمات استشارية مهنية. نحن لا ندعي تمثيل أي جهة رسمية ولسنا منصة تابعة لأي قطاع إداري عام. خدماتنا تقتصر على الدعم الفني والإداري الاستشاري.
+              تنبيه قانوني: مكتب الشمري هو علامة تجارية مملوكة لمؤسسة خاصة تقدم خدمات استشارية مهنية. نحن لا ندعي تمثيل أي جهة رسمية ولسنا منصة تابعة لأي قطاع إداري عام. خدماتنا تقتصر على الدعم الفني والإداري الاستشاري وتيسير المسارات النظامية.
             </div>
           </div>
           <div>
@@ -149,7 +149,7 @@ export default function Home() {
           </div>
           <div>
             <h4 className="font-bold mb-4">تواصل معنا</h4>
-            <p className="text-sm text-muted-foreground">info@muneer.io</p>
+            <p className="text-sm text-muted-foreground">info@alshammari.io</p>
             <p className="text-sm text-muted-foreground flex items-center gap-2">
               <MessageCircle className="h-4 w-4 text-green-600" />
               تواصل عبر واتساب
@@ -157,7 +157,7 @@ export default function Home() {
           </div>
         </div>
         <div className="container mx-auto px-4 mt-12 pt-8 border-t text-center text-sm text-muted-foreground">
-          &copy; {new Date().getFullYear()} Muneer. جميع الحقوق محفوظة كعلامة تجارية استشارية مستقلة.
+          &copy; {new Date().getFullYear()} الشمري. جميع الحقوق محفوظة كعلامة تجارية استشارية مستقلة.
         </div>
       </footer>
     </div>

@@ -19,7 +19,7 @@ export function Navbar() {
         <div className="flex items-center gap-2">
           <Link href="/" className="flex items-center gap-2 font-headline text-xl font-bold text-primary">
             <ShieldCheck className="h-8 w-8 text-accent" />
-            <span>منير للخدمات الإجرائية</span>
+            <span>الشمري للخدمات الإجرائية</span>
           </Link>
         </div>
 
