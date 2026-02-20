@@ -3,51 +3,51 @@ import { Globe, FileText, Briefcase, Landmark } from "lucide-react"
 
 const categories = [
   {
-    title: "تيسير الإجراءات والخدمات الإدارية",
-    description: "تسهيل ومساندة في المعاملات النظامية",
+    title: "تسهيل الإجراءات الإدارية",
+    description: "مساندة مهنية في المعاملات الإجرائية",
     icon: Landmark,
     services: [
-      { name: "تيسير الإجراءات الرسمية والإدارية", description: "دعم إداري شامل لضمان سرعة الإنجاز." },
-      { name: "دعم إداري في الإجراءات الرسمية", description: "مساندة كاملة في كافة الخطوات النظامية." },
-      { name: "تسهيل استخراج الوثائق الرسمية", description: "متابعة دقيقة لاستخراج كافة المستندات المطلوبة." },
-      { name: "مساندة في إنجاز الإجراءات النظامية", description: "حلول إجرائية للملفات المتعثرة والعالقة." },
-      { name: "المساعدة في تسوية المخالفات", description: "إدارة وإنهاء الملفات العالقة والمتعثرة." },
-      { name: "إنهاء القضايا العالقة", description: "حلول إجرائية لضمان سلامة الملفات." },
+      { name: "تسهيل الإجراءات الرسمية والإدارية", description: "دعم إشرافي وتنظيمي لضمان سلاسة المسار الإداري." },
+      { name: "دعم إداري في الإجراءات الرسمية", description: "مساندة في التحضير والاستيفاء الكامل للمتطلبات." },
+      { name: "تسهيل استخراج الوثائق الرسمية", description: "متابعة مهنية وتنسيقية لضمان إصدار المستندات." },
+      { name: "مساندة في إنجاز الإجراءات النظامية", description: "حلول استشارية لتنظيم الملفات الإدارية المعقدة." },
+      { name: "المساعدة في تسوية المخالفات", description: "استشارات إدارية لتسوية الملفات العالقة والمتعثرة." },
+      { name: "إنهاء القضايا العالقة", description: "دعم إداري مهني لرفع القيود وتسوية الوضع النظامي." },
     ]
   },
   {
     title: "إدارة وثائق الإقامة والسفر",
-    description: "تنظيم وتيسير التنقل والإقامة",
+    description: "تنسيق وتيسير مسارات التنقل",
     icon: Globe,
     services: [
-      { name: "تيسير الإقامة والتنقل", description: "إدارة وتيسير وثائق الإقامة والتنقل." },
-      { name: "تسهيل إصدار وثائق السفر", description: "دعم إجراءات الجوازات والتأشيرات الرسمية." },
-      { name: "تسهيل رفع قيود السفر", description: "معالجة الطلبات الرسمية لرفع القيود النظامية." },
-      { name: "إدارة وتجديد وثائق الإقامة", description: "تنظيم وتجديد هويات المقيمين." },
+      { name: "تيسير الإقامة والتنقل", description: "إدارة استشارية وتيسير لوثائق الإقامة والتنقل الشخصي." },
+      { name: "تسهيل إصدار وثائق السفر", description: "دعم في تحضير وتجهيز متطلبات وثائق السفر." },
+      { name: "تسهيل رفع قيود السفر", description: "استشارات مهنية لمعالجة طلبات رفع القيود الإجرائية." },
+      { name: "إدارة وتجديد وثائق الإقامة", description: "تنظيم إداري لمواعيد وتجديد هويات المقيمين." },
     ]
   },
   {
-    title: "التوثيق والبيانات الشخصية",
-    description: "اعتماد وتوثيق المستندات الرسمية",
+    title: "التوثيق والبيانات المهنية",
+    description: "دعم متطلبات المصادقة والبيانات",
     icon: FileText,
     services: [
-      { name: "اعتماد وتوثيق المستندات", description: "دعم متطلبات التوثيق والمصادقة لدى الجهات المختصة." },
-      { name: "إدارة شؤون الهوية الشخصية", description: "تسهيل استخراج وتجديد الهوية الوطنية والوثائق الأسرية." },
-      { name: "دعم إجراءات التوثيق الأسري", description: "توثيق العقود والوثائق العائلية الرسمية." },
-      { name: "تسهيل الحصول على رخص القيادة", description: "تنسيق متطلبات رخص القيادة الرسمية." },
-      { name: "دعم متطلبات السلامة والأمن", description: "ضمان الامتثال لمعايير السلامة والأمن النظامية." },
+      { name: "اعتماد وتوثيق المستندات", description: "مساندة في استيفاء شروط المصادقة لدى مكاتب التوثيق." },
+      { name: "إدارة شؤون الهوية الشخصية", description: "تنسيق مهني لاستخراج وتجديد بيانات الهوية الشخصية." },
+      { name: "دعم إجراءات التوثيق الأسري", description: "مساندة في توثيق العقود والوثائق الشخصية الرسمية." },
+      { name: "تسهيل الحصول على رخص القيادة", description: "تنسيق متطلبات ومواعيد رخص القيادة المهنية." },
+      { name: "دعم متطلبات السلامة والأمن", description: "إرشادات مهنية لضمان الامتثال لمعايير السلامة النظامية." },
     ]
   },
   {
-    title: "شؤون العمل وتراخيص الأنشطة",
-    description: "تنظيم الأعمال والعلاقات العمالية",
+    title: "شؤون العمل والتراخيص",
+    description: "تنظيم مسارات الأعمال والأنشطة",
     icon: Briefcase,
     services: [
-      { name: "دعم تراخيص الأعمال", description: "تسهيل الحصول على التصاريح المهنية والتجارية." },
-      { name: "إدارة وتنظيم شؤون العمل", description: "تنسيق شؤون العمل والموارد البشرية." },
-      { name: "دعم تسجيل الأنشطة التجارية", description: "تأسيس وتسجيل الكيانات التجارية رسمياً." },
-      { name: "تنسيق العلاقات العمالية", description: "إدارة وتنسيق شؤون الكوادر البشرية." },
-      { name: "تصاريح المشاريع والأنشطة", description: "دعم إجراءات الأنشطة التجارية والمشاريع." },
+      { name: "دعم تراخيص الأعمال", description: "تسهيل متطلبات الحصول على التصاريح المهنية." },
+      { name: "إدارة وتنظيم شؤون العمل", description: "تنسيق إداري لشؤون الكوادر والموارد البشرية." },
+      { name: "دعم تسجيل الأنشطة التجارية", description: "مساندة في إجراءات تأسيس وتسجيل الكيانات المهنية." },
+      { name: "تنسيق العلاقات العمالية", description: "تنظيم استشاري لشؤون العمل والعلاقات المهنية." },
+      { name: "تصاريح المشاريع والأنشطة", description: "دعم إجرائي للحصول على تراخيص الأنشطة المتخصصة." },
     ]
   }
 ]
@@ -55,27 +55,26 @@ const categories = [
 export function ServicesSection() {
   return (
     <section id="services" className="py-20 bg-background">
+      <div className="container mx-auto px-4 text-center mb-12">
+        <h2 className="text-3xl font-bold text-primary mb-4">نقدم الخدمات الاستشارية التالية</h2>
+        <p className="text-muted-foreground">نعمل على تنظيم ودعم مساراتك الإدارية بكفاءة استشارية عالية.</p>
+      </div>
       <div className="container mx-auto px-4">
-        <div className="text-center mb-16 space-y-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-primary font-headline">إنجاز المعاملات الرسمية</h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">نعمل على تيسير كافة الإجراءات الإدارية والنظامية بكفاءة عالية ومهنية متخصصة.</p>
-        </div>
-
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {categories.map((cat, idx) => (
-            <div key={idx} className="space-y-6">
-              <div className="flex items-center gap-3 text-primary">
+            <div key={idx} className="space-y-6 text-right">
+              <div className="flex items-center gap-3 text-primary justify-start">
                 <div className="p-2 rounded-lg bg-primary/10">
                   <cat.icon className="h-6 w-6" />
                 </div>
-                <h3 className="font-bold text-xl">{cat.title}</h3>
+                <h3 className="font-bold text-lg">{cat.title}</h3>
               </div>
-              <div className="grid gap-4">
+              <div className="grid gap-3">
                 {cat.services.map((svc, sidx) => (
                   <Card key={sidx} className="hover:shadow-md transition-shadow border-none bg-secondary/30">
                     <CardHeader className="p-4">
-                      <CardTitle className="text-base">{svc.name}</CardTitle>
-                      <CardDescription className="text-xs line-clamp-2">{svc.description}</CardDescription>
+                      <CardTitle className="text-sm">{svc.name}</CardTitle>
+                      <CardDescription className="text-xs">{svc.description}</CardDescription>
                     </CardHeader>
                   </Card>
                 ))}
