@@ -59,12 +59,6 @@ export function Navbar() {
               </SheetContent>
             </Sheet>
           )}
-          
-          {!mounted && (
-            <Button variant="ghost" size="icon" className="lg:hidden">
-              <Menu className="h-6 w-6" />
-            </Button>
-          )}
         </div>
       </div>
     </header>
