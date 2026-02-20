@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-government",
+      "description": "Professional government building or digital services concept",
+      "imageUrl": "https://images.unsplash.com/photo-1717501220725-83f151c447e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnb3Zlcm5tZW50JTIwZGlnaXRhbHxlbnwwfHx8fDE3NzE1NjUwOTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "government digital"
+    },
+    {
+      "id": "service-public",
+      "description": "Public services icon/image",
+      "imageUrl": "https://images.unsplash.com/photo-1556011302-64f47124a8fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwdWJsaWMlMjBzZXJ2aWNlfGVufDB8fHx8MTc3MTU2NTA5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "public service"
+    },
+    {
+      "id": "service-electronic",
+      "description": "Electronic digital services",
+      "imageUrl": "https://images.unsplash.com/photo-1627549263593-5c537b83673e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaWdpdGFsJTIwcGxhdGZvcm18ZW58MHx8fHwxNzcxNTY1MDkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital platform"
+    },
+    {
+      "id": "service-tracking",
+      "description": "Transaction tracking concept",
+      "imageUrl": "https://images.unsplash.com/photo-1725429976920-492648a26ac7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0cmFja2luZyUyMGRlbGl2ZXJ5fGVufDB8fHx8MTc3MTU2NTA5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tracking delivery"
+    }
+  ]
 }
