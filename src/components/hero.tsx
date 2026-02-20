@@ -1,11 +1,10 @@
 import { Button } from "@/components/ui/button"
 import { ArrowLeft, Sparkles, MessageCircle, ShieldCheck } from "lucide-react"
 import Image from "next/image"
-import { PlaceHolderImages } from "@/lib/placeholder-images"
 
 export function Hero() {
-  const heroImg = PlaceHolderImages.find(img => img.id === 'hero-government')
   const whatsappUrl = "https://wa.me/966582684192";
+  const heroImgUrl = "https://www.alahli.com/-/media/project/snb/snb-web/02-2-al-wessam-gold/resized/component-02--priority--wessam-rmwelcoming-male-dsc0143-edited-desktop-506--348.jpg?h=348&iar=0&w=506&hash=70AA906D5C9071AF5F1EF617F6946526";
 
   return (
     <section className="relative overflow-hidden py-12 md:py-24 bg-gradient-to-b from-secondary to-background">
@@ -32,15 +31,14 @@ export function Hero() {
           </div>
         </div>
         <div className="relative aspect-video md:aspect-square rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
-          {heroImg && (
-            <Image
-              src={heroImg.imageUrl}
-              alt={heroImg.description}
-              fill
-              className="object-cover"
-              data-ai-hint={heroImg.imageHint}
-            />
-          )}
+          <Image
+            src={heroImgUrl}
+            alt="الشمري للخدمات الاستشارية"
+            fill
+            className="object-cover"
+            priority
+            data-ai-hint="professional consultant"
+          />
         </div>
       </div>
     </section>
