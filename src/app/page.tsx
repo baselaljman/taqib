@@ -1,7 +1,6 @@
 import { Navbar } from "@/components/navbar"
 import { Hero } from "@/components/hero"
 import { ServicesSection } from "@/components/services-section"
-import { AITools } from "@/components/ai-tools"
 import { Shield, CheckCircle, Zap, Headphones, MessageCircle, AlertCircle } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
@@ -28,7 +27,7 @@ export default function Home() {
         <section className="py-12 bg-white border-y">
           <div className="container mx-auto px-4 text-center space-y-6">
             <h2 className="text-2xl md:text-3xl font-bold text-primary font-headline">نستقبل جميع الاستفسارات من الأفراد والمؤسسات</h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto font-medium">فريقنا الاستشاري جاهز لتقديم الدعم الفني والإداري حول كافة الإجراءات والنظم المعمول بها لضمان جودة معاملاتكم الإدارية.</p>
+            <p className="text-muted-foreground max-w-2xl mx-auto font-medium">فريقنا الاستشاري جاهز لتقديم الدعم الفني والإداري حول كافة الإجراءات والنظم المعمول بها لضمان جودة معاملاتكم الإدارية الرسمية.</p>
             <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white gap-3 px-12 py-6 text-xl rounded-2xl shadow-lg" asChild>
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
                 <MessageCircle className="h-6 w-6" />
@@ -37,8 +36,6 @@ export default function Home() {
             </Button>
           </div>
         </section>
-
-        <AITools />
 
         <section className="py-20 bg-primary text-white overflow-hidden relative">
           <div className="absolute top-0 right-0 w-64 h-64 bg-accent/20 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl" />
@@ -143,7 +140,7 @@ export default function Home() {
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li><a href="#" className="hover:text-primary">عن المكتب الاستشاري</a></li>
               <li><a href="#services" className="hover:text-primary">الخدمات الاستشارية</a></li>
-              <li><a href="#" className="hover:text-primary">الاستفسارات المهنية</a></li>
+              <li><a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="hover:text-primary">الاستفسارات المهنية</a></li>
             </ul>
           </div>
           <div>

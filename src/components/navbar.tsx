@@ -27,7 +27,6 @@ export function Navbar() {
         <nav className="hidden lg:flex items-center gap-6">
           <Link href="/" className="text-sm font-medium hover:text-accent transition-colors">الرئيسية</Link>
           <Link href="#services" className="text-sm font-medium hover:text-accent transition-colors">تيسير الإجراءات</Link>
-          <Link href="#tools" className="text-sm font-medium hover:text-accent transition-colors">أدوات الدعم الذكية</Link>
           <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="text-sm font-medium hover:text-accent transition-colors text-green-600 font-bold flex items-center gap-1">
             <MessageCircle className="h-4 w-4" />
             تواصل واتساب
@@ -45,7 +44,7 @@ export function Navbar() {
             الدخول للنظام
           </Button>
           
-          {mounted ? (
+          {mounted && (
             <Sheet>
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon" className="lg:hidden">
@@ -56,7 +55,6 @@ export function Navbar() {
                 <nav className="flex flex-col gap-4 mt-8">
                   <Link href="/" className="text-lg font-medium">الرئيسية</Link>
                   <Link href="#services" className="text-lg font-medium">تيسير الإجراءات</Link>
-                  <Link href="#tools" className="text-lg font-medium">أدوات الدعم الذكية</Link>
                   <Link href="/dashboard" className="text-lg font-medium">المعاملات النشطة</Link>
                   <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="text-lg font-medium text-green-600 flex items-center gap-2">
                     <MessageCircle className="h-5 w-5" />
@@ -65,7 +63,9 @@ export function Navbar() {
                 </nav>
               </SheetContent>
             </Sheet>
-          ) : (
+          )}
+          
+          {!mounted && (
             <Button variant="ghost" size="icon" className="lg:hidden">
               <Menu className="h-6 w-6" />
             </Button>
