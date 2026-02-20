@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { ShieldCheck, LayoutDashboard, Menu, MessageCircle } from "lucide-react"
+import { ShieldCheck, Menu, MessageCircle } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
 import { useState, useEffect } from "react"
@@ -34,14 +34,10 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <Button variant="outline" size="sm" asChild className="hidden sm:flex border-accent text-accent hover:bg-accent hover:text-white">
-            <Link href="/dashboard" className="flex items-center gap-2">
-              <LayoutDashboard className="h-4 w-4" />
-              المعاملات النشطة
-            </Link>
-          </Button>
-          <Button size="sm" className="bg-primary text-white hover:bg-primary/90">
-            الدخول للنظام
+          <Button size="sm" className="bg-green-600 text-white hover:bg-green-700 hidden sm:flex" asChild>
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+              تواصل الآن
+            </a>
           </Button>
           
           {mounted && (
@@ -55,7 +51,6 @@ export function Navbar() {
                 <nav className="flex flex-col gap-4 mt-8">
                   <Link href="/" className="text-lg font-medium">الرئيسية</Link>
                   <Link href="#services" className="text-lg font-medium">تيسير الإجراءات</Link>
-                  <Link href="/dashboard" className="text-lg font-medium">المعاملات النشطة</Link>
                   <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="text-lg font-medium text-green-600 flex items-center gap-2">
                     <MessageCircle className="h-5 w-5" />
                     تواصل واتساب

@@ -98,8 +98,7 @@ export default function Home() {
                 </li>
               </ul>
               <div className="flex gap-4 mt-6">
-                <Button size="lg" className="bg-primary hover:bg-primary/90">سجل حسابك</Button>
-                <Button size="lg" variant="outline" className="border-green-600 text-green-600" asChild>
+                <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white" asChild>
                   <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">تواصل واتساب الآن</a>
                 </Button>
               </div>
@@ -118,7 +117,7 @@ export default function Home() {
                  <p className="text-sm text-muted-foreground">بخصوصية وأمان تام</p>
                </div>
                <div className="bg-white p-6 rounded-2xl shadow-sm space-y-2 translate-y-8">
-                 <h4 className="font-bold text-primary">تنظيم دقيق</h4>
+                 <h4 className="font-bold text-primary">تنسيق دقيق</h4>
                  <p className="text-sm text-muted-foreground">للمسارات الإجرائية النظامية</p>
                </div>
             </div>
