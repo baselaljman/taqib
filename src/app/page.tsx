@@ -161,7 +161,7 @@ export default function Home() {
             </p>
           </div>
         </div>
-        <div className="container mx-auto px-4 mt-12 pt-8 border-t text-center text-sm text-muted-foreground">
+        <div className="container mx-auto px-4 mt-12 pt-8 border-t text-center text-sm text-muted-foreground pb-20 md:pb-8">
           &copy; {new Date().getFullYear()} الشمري. جميع الحقوق محفوظة كعلامة تجارية استشارية مستقلة.
         </div>
       </footer>
