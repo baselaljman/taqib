@@ -6,6 +6,8 @@ import { Shield, CheckCircle, Zap, Headphones, MessageCircle, AlertCircle } from
 import { Button } from "@/components/ui/button"
 
 export default function Home() {
+  const whatsappUrl = "https://wa.me/966582684192";
+
   return (
     <div className="flex flex-col min-h-screen">
       <Navbar />
@@ -13,7 +15,7 @@ export default function Home() {
       <main className="flex-1">
         {/* إخلاء مسؤولية علوي بارز لضمان الشفافية والامتثال لسياسات الإعلانات */}
         <div className="bg-amber-50 border-b border-amber-200 py-3">
-          <div className="container mx-auto px-4 flex items-center justify-center gap-2 text-xs md:text-sm text-amber-900 font-medium">
+          <div className="container mx-auto px-4 flex items-center justify-center gap-2 text-xs md:text-sm text-amber-900 font-medium text-center">
             <AlertCircle className="h-4 w-4 shrink-0" />
             <span>تنبيه هام: مكتب الشمري هو منصة استشارية إدارية خاصة ومستقلة تماماً، لا ندعي تمثيل أي قطاع رسمي ولسنا جهة تابعة لأي مرفق إداري عام.</span>
           </div>
@@ -26,10 +28,12 @@ export default function Home() {
         <section className="py-12 bg-white border-y">
           <div className="container mx-auto px-4 text-center space-y-6">
             <h2 className="text-2xl md:text-3xl font-bold text-primary font-headline">نستقبل جميع الاستفسارات من الأفراد والمؤسسات</h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto">فريقنا الاستشاري جاهز لتقديم الدعم الفني والإداري حول كافة الإجراءات والنظم المعمول بها لضمان جودة معاملاتكم الإدارية.</p>
-            <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white gap-3 px-12 py-6 text-xl rounded-2xl shadow-lg">
-              <MessageCircle className="h-6 w-6" />
-              ارسل لنا الآن واتساب للاستفسارات المهنية
+            <p className="text-muted-foreground max-w-2xl mx-auto font-medium">فريقنا الاستشاري جاهز لتقديم الدعم الفني والإداري حول كافة الإجراءات والنظم المعمول بها لضمان جودة معاملاتكم الإدارية.</p>
+            <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white gap-3 px-12 py-6 text-xl rounded-2xl shadow-lg" asChild>
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+                <MessageCircle className="h-6 w-6" />
+                ارسل لنا الآن واتساب للاستفسارات المهنية
+              </a>
             </Button>
           </div>
         </section>
@@ -50,7 +54,7 @@ export default function Home() {
                   <Shield className="h-8 w-8 text-accent" />
                 </div>
                 <h3 className="text-xl font-bold">مساندة إدارية متخصصة</h3>
-                <p className="text-primary-foreground/60 text-sm">دعم شامل في تنظيم المسارات الإجرائية والملفات الإدارية.</p>
+                <p className="text-primary-foreground/60 text-sm">دعم شامل في تنظيم المسارات الإجرائية والملفات الإدارية الرسمية.</p>
               </div>
               <div className="text-center space-y-4">
                 <div className="mx-auto w-16 h-16 flex items-center justify-center rounded-2xl bg-white/10 backdrop-blur-md">
@@ -98,7 +102,9 @@ export default function Home() {
               </ul>
               <div className="flex gap-4 mt-6">
                 <Button size="lg" className="bg-primary hover:bg-primary/90">سجل حسابك</Button>
-                <Button size="lg" variant="outline" className="border-green-600 text-green-600">تواصل واتساب الآن</Button>
+                <Button size="lg" variant="outline" className="border-green-600 text-green-600" asChild>
+                  <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">تواصل واتساب الآن</a>
+                </Button>
               </div>
             </div>
             <div className="flex-1 grid grid-cols-2 gap-4">
@@ -151,8 +157,10 @@ export default function Home() {
             <h4 className="font-bold mb-4">تواصل معنا</h4>
             <p className="text-sm text-muted-foreground">info@alshammari.io</p>
             <p className="text-sm text-muted-foreground flex items-center gap-2">
-              <MessageCircle className="h-4 w-4 text-green-600" />
-              تواصل عبر واتساب
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-green-600 transition-colors">
+                <MessageCircle className="h-4 w-4 text-green-600" />
+                تواصل عبر واتساب: 0582684192
+              </a>
             </p>
           </div>
         </div>

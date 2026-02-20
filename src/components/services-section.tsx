@@ -3,14 +3,14 @@ import { Globe, FileText, Briefcase, Landmark, ShieldCheck } from "lucide-react"
 
 const categories = [
   {
-    title: "تسهيل الإجراءات الإدارية",
+    title: "تسهيل الإجراءات الرسمية والإدارية",
     description: "مساندة مهنية في المعاملات الإجرائية الرسمية",
     icon: Landmark,
     services: [
       { name: "تسهيل الإجراءات الرسمية والإدارية", description: "دعم إشرافي وتنظيمي لضمان سلاسة المسار الإداري." },
-      { name: "دعم إداري في الإجراءات النظامية", description: "مساندة في التحضير والاستيفاء الكامل للمتطلبات." },
+      { name: "دعم إداري في الإجراءات النظامية", description: "مساندة في التحضير والاستيفاء الكامل للمتطلبات الرسمية." },
       { name: "تسهيل استخراج الوثائق الرسمية", description: "متابعة مهنية وتنسيقية لضمان إصدار المستندات." },
-      { name: "مساندة في إنجاز المسارات الإجرائية", description: "حلول استشارية لتنظيم الملفات الإدارية المعقدة." },
+      { name: "مساندة في إنجاز الإجراءات النظامية", description: "حلول استشارية لتنظيم الملفات الإدارية المعقدة." },
       { name: "المساعدة في تسوية المخالفات الإدارية", description: "استشارات مهنية لتسوية الملفات العالقة والمتعثرة." },
       { name: "إنهاء القضايا والملفات العالقة", description: "دعم إداري مهني لرفع القيود وتسوية الوضع الإجرائي." },
     ]
@@ -27,7 +27,7 @@ const categories = [
     ]
   },
   {
-    title: "التوثيق والبيانات المهنية",
+    title: "دعم متطلبات التوثيق والمصادقة",
     description: "دعم متطلبات المصادقة والبيانات الرسمية",
     icon: FileText,
     services: [
@@ -39,7 +39,7 @@ const categories = [
     ]
   },
   {
-    title: "شؤون العمل والتراخيص",
+    title: "تنظيم شؤون العمل والتراخيص",
     description: "تنظيم مسارات الأعمال والأنشطة المهنية",
     icon: Briefcase,
     services: [
@@ -58,15 +58,15 @@ export function ServicesSection() {
       <div className="container mx-auto px-4 text-center mb-12">
         <h2 className="text-3xl font-bold text-primary mb-4 flex items-center justify-center gap-3">
           <ShieldCheck className="h-8 w-8 text-accent" />
-          الخدمات الاستشارية المتاحة حالياً
+          نقدم الخدمات الاستشارية التالية
         </h2>
-        <p className="text-muted-foreground">نقدم الخدمات الآتية من خلال مكتبنا المستقل لدعم مساراتكم الإدارية والنظامية.</p>
+        <p className="text-muted-foreground">نقدم الدعم المهني من خلال مكتبنا المستقل لتيسير مساراتكم الإدارية والنظامية.</p>
       </div>
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {categories.map((cat, idx) => (
             <div key={idx} className="space-y-6 text-right">
-              <div className="flex items-center gap-3 text-primary justify-start">
+              <div className="flex items-center gap-3 text-primary justify-start border-b pb-2">
                 <div className="p-2 rounded-lg bg-primary/10">
                   <cat.icon className="h-6 w-6" />
                 </div>

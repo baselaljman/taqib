@@ -5,6 +5,7 @@ import { PlaceHolderImages } from "@/lib/placeholder-images"
 
 export function Hero() {
   const heroImg = PlaceHolderImages.find(img => img.id === 'hero-government')
+  const whatsappUrl = "https://wa.me/966582684192";
 
   return (
     <section className="relative overflow-hidden py-12 md:py-24 bg-gradient-to-b from-secondary to-background">
@@ -22,9 +23,11 @@ export function Hero() {
           </p>
           <div className="flex flex-wrap gap-4">
             <Button size="lg" className="bg-primary text-white px-8">استكشف خدماتنا الاستشارية</Button>
-            <Button size="lg" variant="outline" className="border-green-600 text-green-600 hover:bg-green-50 flex gap-2">
-              <MessageCircle className="h-5 w-5" />
-              تواصل للاستفسار عبر واتساب
+            <Button size="lg" variant="outline" className="border-green-600 text-green-600 hover:bg-green-50 flex gap-2" asChild>
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+                <MessageCircle className="h-5 w-5" />
+                تواصل للاستفسار عبر واتساب
+              </a>
             </Button>
           </div>
         </div>
